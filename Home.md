@@ -6,3 +6,6 @@
 
 # Live server (inside indecision folder)
 `live-server public`
+
+# Aula 21:
+`babel src/playground/built-it-visible.js --out-file=public/scripts/app.js --presets=env,react --watch `
