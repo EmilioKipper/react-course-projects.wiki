@@ -10,6 +10,6 @@
 # Aula 21:
 `babel src/playground/built-it-visible.js --out-file=public/scripts/app.js --presets=env,react --watch `
 
-# Usar ponto de exclamação antes de um valor não boolean para transformar em boolean (ex: undefined):
+# Ponto de exclamação antes de um valor não boolean para transformar em boolean (ex: undefined):
 `!!undefined -> false`
 
