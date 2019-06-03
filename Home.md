@@ -1,4 +1,4 @@
-# Dependencias do node_modules
+# Dependencias do node_modules dentro da pasta do indecision-app
 `yarn install`
 
 # Babel-watch command
