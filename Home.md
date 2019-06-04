@@ -13,3 +13,4 @@
 # Ponto de exclamação antes de um valor não boolean para transformar em boolean (ex: undefined):
 `!!undefined -> false`
 
+# class -> definição -> render -> return
