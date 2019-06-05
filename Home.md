@@ -14,3 +14,10 @@
 `!!undefined -> false`
 
 # class -> definição -> render -> return
+
+# Classes
+Dentro das classes:
+
+1. Construtor : onde faz os bind das funções FORA do construtor, e faz super(props).
+2. Funções/Métodos.
+3. render () { jsx }
